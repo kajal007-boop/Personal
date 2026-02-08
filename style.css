@@ -1,0 +1,43 @@
+nav {
+    background: rgb(40, 39, 39);
+}
+a {
+    color: white;
+}
+div {
+    text-align: center;
+    padding: 70px;
+    margin: 70px;
+}
+button {
+    color: white;
+    background: rgb(25, 22, 13);
+    border-radius: 5px;
+    padding: 10px;
+}
+form {
+    padding: 20px;
+   
+}
+.AB {
+padding: 15px;
+margin: 5px;
+background: rgb(34, 29, 3);
+color: white;
+margin-left: 5px;
+
+}
+button:hover {
+    background: rgb(101, 93, 59);
+    color: black;
+}
+body {
+    background: rgb(68, 68, 40);
+}
+h1 {
+color: black;
+
+}
+table {
+    border: black;
+}
